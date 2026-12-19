@@ -1,0 +1,22 @@
+.list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  min-width: 0;
+}
+
+.empty {
+  margin: 0;
+  padding: 24px 14px;
+  background: #f4f7f4;
+  border: 1px dashed #c8d7cd;
+  border-radius: 8px;
+  text-align: center;
+  color: #526d63;
+  line-height: 1.5;
+}
