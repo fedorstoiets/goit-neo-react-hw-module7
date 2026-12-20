@@ -1,6 +1,4 @@
-# React Homework — Module 7: Asynchronous Redux and Memoization
-
-**Neoversity | React | Homework 14**
+# Тема 14. Асинхронний Redux і мемоїзація. Фiнальна домашня робота
 
 Phonebook is a responsive contact manager that stores contacts on a remote MockAPI backend. It refactors [Module 6](https://github.com/fedorstoiets/goit-neo-react-hw-module6) to replace local persistence with asynchronous Redux Toolkit operations, Axios requests, and memoized selectors.
 
@@ -8,7 +6,6 @@ Phonebook is a responsive contact manager that stores contacts on a remote MockA
 
 - [GitHub repository](https://github.com/fedorstoiets/goit-neo-react-hw-module7)
 - [Live application on Vercel](https://goit-neo-react-hw-module7-kappa-ten.vercel.app/)
-- [Download repository ZIP](https://github.com/fedorstoiets/goit-neo-react-hw-module7/archive/refs/heads/main.zip)
 
 ## Features
 
